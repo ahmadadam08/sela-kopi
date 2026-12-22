@@ -1,0 +1,10 @@
+{
+  "Espresso":    {"radius":0.83,"height":1.12,"foot":0.54,"curve":0.37,"handle":0.50,"plate":1.39},
+  "Doppio":      {"radius":0.86,"height":1.48,"foot":0.70,"curve":0.66,"handle":0.55,"plate":1.47},
+  "Americano":   {"radius":1.00,"height":2.13,"foot":0.86,"curve":1.00,"handle":0.61,"plate":0},
+  "Macchiato":   {"radius":0.73,"height":1.65,"foot":0.81,"curve":1.35,"handle":0,"plate":0},
+  "Piccolo":     {"radius":0.77,"height":1.79,"foot":0.64,"curve":0.90,"handle":0,"plate":0},
+  "FlatWhite":   {"radius":1.13,"height":1.32,"foot":0.46,"curve":0.42,"handle":0.53,"plate":1.79},
+  "Cappuccino":  {"radius":1.04,"height":1.69,"foot":0.53,"curve":0.51,"handle":0.58,"plate":1.71},
+  "Latte":       {"radius":0.91,"height":2.48,"foot":0.68,"curve":0.76,"handle":0.57,"plate":0}
+}

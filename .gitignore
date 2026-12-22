@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.blend1
+__pycache__/
+.qa/
+debug.log
+
+.data/
+.codex/
+.env
+.env.*
+*.sqlite
+*.sqlite-*
+*.pem
+*.key

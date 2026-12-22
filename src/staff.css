@@ -1,0 +1,689 @@
+.ops {
+  --brown: #38231b;
+  --rust: #9b411b;
+  --edge: #e6dacb;
+  color: var(--brown);
+  background: #f8f4ed;
+  min-height: 100svh;
+  font-size: 14px;
+}
+.ops h1,
+.ops h2,
+.ops h3,
+.ops .mark,
+.ops .metrics strong {
+  font-family: Fraunces, Georgia, serif;
+  letter-spacing: -0.04em;
+  font-weight: 500;
+}
+.ops h1 {
+  font-size: clamp(34px, 4vw, 56px);
+  margin: 6px 0;
+}
+.ops h3 {
+  font-size: 23px;
+  margin: 0;
+}
+.ops a,
+.ops button,
+.ops .between,
+.ops .tabs,
+.ops .filters,
+.ops .actions,
+.ops .rank,
+.ops .exports,
+.ops .records strong {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.ops a,
+.ops button {
+  font-weight: 600;
+  min-height: 44px;
+}
+.ops button,
+.ops input,
+.ops select {
+  border: 1px solid var(--edge);
+  background: #fffcf7;
+  border-radius: 12px;
+  padding: 10px 15px;
+  min-height: 44px;
+}
+.ops button {
+  justify-content: center;
+}
+.ops button:hover:enabled {
+  border-color: #ab6b49;
+  background: #f6e6d5;
+}
+.ops .solid,
+.ops .tabs button[aria-pressed='true'] {
+  background: var(--brown);
+  border-color: transparent;
+  color: white;
+}
+.ops .solid:hover:enabled,
+.ops .tabs button[aria-pressed='true']:hover {
+  background: #773918;
+}
+.ops .between,
+.ops .filters,
+.ops .actions {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.ops label {
+  display: block;
+  font-weight: 600;
+}
+.ops label input:not([type='checkbox']),
+.ops label select {
+  display: block;
+  width: 100%;
+  font-weight: 400;
+  margin-top: 7px;
+}
+.ops input[type='checkbox'] {
+  accent-color: var(--rust);
+  min-height: 0;
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+}
+.ops input:focus,
+.ops select:focus,
+.ops a:focus-visible {
+  outline: 2px solid #be6738;
+  outline-offset: 2px;
+}
+.ops small,
+.ops p {
+  color: #745f51;
+  font-size: 13px;
+}
+.ops .eyeline {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--rust);
+}
+.ops .mark {
+  font-size: 30px;
+  gap: 12px;
+  color: #fff3df;
+}
+.ops .mark svg {
+  color: #efb581;
+  width: 32px;
+  height: 32px;
+}
+.ops .sign {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  min-height: 100svh;
+}
+.ops .sign-art,
+.ops aside {
+  background: radial-gradient(ellipse at 10% 0%, #54392e, #2a1914 76%);
+  color: #fff3df;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.ops .sign-art {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 7% 10% 12%;
+  gap: 32px;
+}
+.ops .sign-art:before,
+.ops aside:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('/kebun.webp') center bottom/cover;
+  filter: invert(1);
+  mix-blend-mode: screen;
+  opacity: 0.12;
+  z-index: -1;
+}
+.ops .sign-art .eyeline,
+.ops aside .eyeline {
+  color: #efb581;
+}
+.ops .sign-art h1 {
+  font-size: clamp(44px, 5.6vw, 92px);
+  line-height: 1.04;
+  margin-top: 22px;
+}
+.ops .cups {
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  filter: drop-shadow(0 16px 12px #1d0b0880);
+}
+.ops .cups img {
+  width: 37%;
+}
+.ops .cups img:nth-child(2) {
+  width: 49%;
+  margin: 0 -14% -8%;
+  z-index: 1;
+}
+.ops .sign form {
+  margin: auto;
+  width: min(395px, 86%);
+  display: grid;
+  gap: 19px;
+  padding: 34px 0;
+}
+.ops .sign form a {
+  justify-content: center;
+  color: var(--rust);
+}
+.ops .demo {
+  display: grid;
+  gap: 9px;
+  background: #efe6da;
+  border-radius: 14px;
+  padding: 20px;
+}
+.ops .demo div {
+  display: flex;
+  justify-content: space-between;
+}
+.ops .demo code {
+  font-size: 13px;
+}
+.ops.shell {
+  display: grid;
+  grid-template-columns: 238px minmax(0, 1fr);
+}
+.ops aside {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: auto;
+  padding: 28px 18px;
+}
+.ops aside:before {
+  background-size: auto 360px;
+  background-repeat: no-repeat;
+  opacity: 0.08;
+}
+.ops aside .eyeline {
+  margin: 28px 12px 6px;
+}
+.ops aside nav {
+  flex: 1;
+}
+.ops aside a,
+.ops aside button {
+  padding: 11px 13px;
+  gap: 12px;
+  margin-bottom: 4px;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+.ops aside a:not(.mark),
+.ops aside button {
+  color: #efdfce;
+  background: transparent;
+  border: none;
+  justify-content: start;
+}
+.ops aside a[aria-current],
+.ops aside a:hover,
+.ops aside button:hover:enabled {
+  background: #fff1de18;
+  color: #ffd29f;
+}
+.ops aside a[aria-current] {
+  box-shadow: inset 3px 0 #f8ba7a;
+}
+.ops aside b {
+  margin-left: auto;
+  background: #f7be80;
+  color: var(--brown);
+  min-width: 22px;
+  border-radius: 12px;
+  text-align: center;
+}
+.ops .desk {
+  padding: clamp(20px, 3.4vw, 62px);
+  max-width: 1560px;
+  width: 100%;
+  margin: 0 auto;
+  min-width: 0;
+}
+.ops .mast {
+  margin-bottom: 24px;
+}
+.ops .filters {
+  margin: 0 0 20px;
+}
+.ops .tabs {
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.ops .tabs button {
+  border: none;
+  background: transparent;
+}
+.ops .queue,
+.ops .metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 298px), 1fr));
+  gap: 18px;
+}
+.ops .queue {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 298px), 1fr));
+}
+.ops article,
+.ops .records,
+.ops .empty,
+.ops .sheet {
+  background: #fffdf9;
+  border: 1px solid var(--edge);
+  padding: 22px;
+  border-radius: 20px;
+  min-width: 0;
+  box-shadow: 0 6px 18px #522c1005;
+}
+.ops .queue article {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ops .queue h3 {
+  font-size: 29px;
+}
+.ops .badge {
+  padding: 5px 10px;
+  background: #eee8e2;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.ops .st0 {
+  background: #fbe6c9;
+  color: #8b3910;
+}
+.ops .st1 {
+  background: #e6ecf6;
+  color: #324b7c;
+}
+.ops .st2,
+.ops .st3 {
+  background: #dceee1;
+  color: #21533b;
+}
+.ops .drink-row {
+  border-top: 1px dashed #cdbbaa;
+  padding: 13px 0;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.ops .drink-row > strong {
+  display: inline-block;
+  margin-right: 8px;
+}
+.ops .queue .drink-row > strong {
+  font-size: 17px;
+}
+.ops .actions {
+  margin-top: auto;
+}
+.ops .actions button {
+  padding: 9px 12px;
+  font-size: 13px;
+}
+.ops .empty {
+  text-align: center;
+  padding: 64px 20px;
+}
+.ops .empty svg {
+  margin: 0 auto 15px;
+  color: var(--rust);
+}
+.ops .empty p {
+  margin: 8px auto;
+  max-width: 375px;
+}
+.ops .metrics {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 18px 0;
+}
+.ops .metrics strong {
+  display: block;
+  font-size: clamp(21px, 2.2vw, 38px);
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+.ops .metrics article:first-child {
+  background: var(--brown);
+  color: #fff2e2;
+}
+.ops .metrics article:first-child small {
+  color: #f2c996;
+}
+.ops .analysis {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 18px;
+}
+.ops .chart {
+  height: 182px;
+  display: flex;
+  gap: clamp(2px, 0.36vw, 9px);
+  margin: 28px 0;
+  background: repeating-linear-gradient(#ebdfd4 0 1px, transparent 1px 25%);
+}
+.ops .chart > div {
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  position: relative;
+  flex: 1;
+}
+.ops .chart i {
+  display: block;
+  width: 100%;
+  max-width: 48px;
+  background: linear-gradient(#cb7746, #94411c);
+  border-radius: 6px 6px 0 0;
+}
+.ops .chart small {
+  position: absolute;
+  top: 102%;
+  font-size: 11px;
+}
+.ops .rank {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--edge);
+  gap: 12px;
+}
+.ops .rank span {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.ops .tablebox {
+  margin: 18px 0;
+  overflow: auto;
+}
+.ops .tablebox a,
+.ops .sign [role='alert'] {
+  color: var(--rust);
+}
+.ops table {
+  width: 100%;
+  font-size: 13px;
+  text-align: left;
+  margin-top: 14px;
+}
+.ops th,
+.ops td {
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--edge);
+  white-space: nowrap;
+}
+.ops th {
+  background: #f6f0e8;
+  color: #745f51;
+}
+.ops th:last-child,
+.ops td:last-child {
+  text-align: right;
+  font-weight: 600;
+}
+.ops .records {
+  margin-top: 22px;
+  padding-block: 0;
+}
+.ops .records > div {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+}
+.ops .records > div + div {
+  border-top: 1px solid var(--edge);
+}
+.ops .records img {
+  width: 64px;
+  background: #f6ede1;
+  border-radius: 12px;
+  padding: 5px;
+}
+.ops .shade {
+  position: fixed;
+  inset: 0;
+  z-index: 6;
+  background: #301a1266;
+  display: grid;
+  place-items: center;
+  backdrop-filter: blur(5px);
+}
+.ops .sheet {
+  width: min(438px, 94vw);
+  max-height: 92svh;
+  overflow: auto;
+  display: grid;
+  gap: 16px;
+}
+.ops .paper {
+  background: white;
+  padding: 3mm;
+  margin: auto;
+  border: 1px dashed #aaa;
+  color: black;
+  font: 12px/1.5 monospace;
+  max-width: 100%;
+}
+.ops .paper h3 {
+  font: bold 23px monospace;
+}
+.ops .paper .drink-row {
+  border-color: black;
+}
+.ops .toast {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 12;
+  padding: 16px 22px;
+  background: #38231b;
+  color: white;
+  border-radius: 16px;
+}
+.ops .toast[role='alert'] {
+  background: #8d361b;
+}
+@media (max-width: 1050px) {
+  .ops.shell {
+    display: block;
+  }
+  .ops aside {
+    height: auto;
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 4px;
+    padding: 12px 4%;
+  }
+  .ops aside nav {
+    grid-row: 2;
+    grid-column: 1/-1;
+    display: flex;
+    overflow: auto;
+  }
+  .ops aside .eyeline {
+    display: none;
+  }
+  .ops aside a,
+  .ops aside button {
+    padding: 8px;
+    margin: 0;
+  }
+  .ops .analysis {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 720px) {
+  .ops .sign {
+    display: block;
+  }
+  .ops .sign-art {
+    padding: 16px 7%;
+  }
+  .ops .sign-art > div {
+    display: none;
+  }
+  .ops .desk {
+    padding: 20px 4%;
+  }
+  .ops .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .ops article {
+    padding: 16px;
+  }
+  .ops .tabs button {
+    padding: 8px;
+    font-size: 13px;
+    gap: 4px;
+  }
+  .ops .records > div {
+    grid-template-columns: 1fr auto;
+    gap: 5px;
+  }
+  .ops .records strong {
+    overflow-wrap: anywhere;
+  }
+  .ops .records img {
+    width: 42px;
+  }
+  .ops aside .mark {
+    font-size: 22px;
+  }
+  .ops aside button {
+    font-size: 12px;
+    max-width: 39vw;
+    overflow: hidden;
+  }
+  .ops .filters input {
+    flex: 1;
+    min-width: 150px;
+  }
+  .ops .metrics strong {
+    font-size: 20px;
+  }
+}
+@media print {
+  @page {
+    margin: 4mm;
+  }
+  body:has(.ops),
+  body:has(.ops) #root,
+  .ops.shell,
+  .ops .desk,
+  .ops .shade,
+  .ops .sheet {
+    display: block;
+    background: white;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+    position: static;
+    border: 0;
+    max-height: none;
+    overflow: visible;
+    backdrop-filter: none;
+  }
+  .ops aside,
+  .ops .mast,
+  .ops .toast,
+  .ops .filters,
+  .ops .exports,
+  .ops .sheet > *:not(.paper),
+  .ops .desk:has(.paper) > *:not(.shade) {
+    display: none !important;
+  }
+  .ops .paper {
+    margin: 0;
+    border: 0;
+    padding: 0;
+    overflow-wrap: anywhere;
+  }
+  .ops .drink-row,
+  .ops article:not(.tablebox),
+  .ops tr {
+    break-inside: avoid;
+  }
+  .ops .tablebox {
+    overflow: visible;
+    padding: 4px;
+  }
+  .ops th,
+  .ops td {
+    padding: 6px 4px;
+    white-space: normal;
+    font-size: 11px;
+  }
+  .ops .report {
+    print-color-adjust: exact;
+  }
+}
+
+@media screen and (max-width: 720px) {
+  .ops .tablebox table,
+  .ops .tablebox tbody,
+  .ops .tablebox tr {
+    display: block;
+  }
+  .ops .tablebox thead {
+    display: none;
+  }
+  .ops .tablebox tr {
+    padding: 10px 0;
+    border-top: 1px solid var(--edge);
+  }
+  .ops .tablebox td {
+    padding: 4px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    white-space: normal;
+    text-align: right;
+    border: 0;
+    overflow-wrap: anywhere;
+  }
+  .ops .tablebox td:before {
+    content: attr(data-label);
+    color: var(--muted);
+    font-weight: 500;
+    white-space: nowrap;
+  }
+}
+@media print {
+  .ops .paper h3 {
+    margin: 4px 0;
+  }
+  .ops .paper .drink-row {
+    font-size: 11px;
+  }
+  .ops .paper .drink-row strong {
+    font-size: 13px;
+  }
+}
